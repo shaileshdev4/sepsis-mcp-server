@@ -1,0 +1,44 @@
+Patient: Marcus Williams | DOB: 1983-08-14 | MRN: SYN-MW-001
+Encounter Day: 3 (ICU)
+Document Type: Sepsis Progress Note + Microbiology + Procalcitonin Trend
+Author: ICU Team
+
+Clinical Course Summary:
+- Admitted with sepsis secondary to urinary source.
+- Initial empiric therapy: Meropenem 1 g IV q8h.
+- Hemodynamics and inflammatory markers improving.
+- No new vasopressor requirement in last 24 hours.
+
+Microbiology Results:
+- Specimen: Urine culture
+- Collection date: Day 2
+- Result status: Final
+- Organism: Escherichia coli
+- Sensitivities:
+  - Sensitive: Ceftriaxone, Cefepime, Ciprofloxacin, Piperacillin-Tazobactam
+  - Intermediate: None reported
+  - Resistant: Ampicillin, Trimethoprim-Sulfamethoxazole
+
+Antibiotic Stewardship Context:
+- Current empiric antibiotic: Meropenem
+- Culture-directed option available: Ceftriaxone
+- No documented beta-lactam allergy in chart.
+- De-escalation candidate: Yes, pending attending approval.
+
+Procalcitonin (PCT) Trajectory:
+- Day 0: 18.4 ng/mL
+- Day 1: 10.2 ng/mL
+- Day 2: 4.8 ng/mL
+- Day 3: 1.2 ng/mL
+- Day 4: 0.3 ng/mL
+
+Current Assessment:
+- Source control appears adequate (UTI identified and treated).
+- Clinical status: Improving.
+- Meets PCT-guided stopping trajectory criteria by Day 4 trend.
+
+Plan:
+1) Review de-escalation from Meropenem to Ceftriaxone with attending physician.
+2) Continue close monitoring for recurrent fever, hypotension, or rising WBC.
+3) If sustained improvement, follow institutional antibiotic duration guidance for complicated UTI-related sepsis.
+4) Prepare discharge planning materials and PCP handoff if trajectory remains stable.
