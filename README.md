@@ -34,7 +34,7 @@ Synthetic **Marcus Williams** bundle for judges (upload as **`DocumentReference`
 
 **Example patient id** (replace with your tenant): `61f96481-85f1-4e25-8fe8-cf8583e973f7`
 
-A shorter alternate sample also exists at repo root: `MARCUS_WILLIAMS_DAY3_DOCUMENTREFERENCE.txt` (different PCT numbers). Prefer **`demo-data/`** for consistency with the PA demo repo.
+Use **`demo-data/`** only for reproducibility (aligned with the companion PA MCP demo bundle).
 
 ---
 

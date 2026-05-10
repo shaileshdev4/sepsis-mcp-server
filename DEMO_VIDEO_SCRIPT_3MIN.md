@@ -44,7 +44,7 @@
 
 ## 1:20–1:50 — Prompt 3: De-escalation
 
-**Do:** Paste **Prompt 3**. Ensure **Day 3** microbiology is in a **`DocumentReference`** (repo sample: `MARCUS_WILLIAMS_DAY3_DOCUMENTREFERENCE.txt`).
+**Do:** Paste **Prompt 3**. Ensure **Day 3** microbiology is in a **`DocumentReference`** (upload from `demo-data/marcus_williams_day3_clinical_update.txt`).
 
 **Expect:** **`RecommendAntibioticDeEscalation`**.
 
@@ -62,7 +62,7 @@
 
 **Say:**
 
-> “Procalcitonin trajectory from the sample note goes **18.4 → 10.2 → 4.8 → 1.2 → 0.3 ng/mL**. The tool applies **coded thresholds** — the LLM does not invent cutoffs. Output should clearly state **support** vs **continue** and cite evidence framing used in the implementation.”
+> “Procalcitonin trajectory from the sample note goes **18.4 → 9.2 → 4.1 → 0.8 → 0.3 ng/mL**. The tool applies **coded thresholds** — the LLM does not invent cutoffs. Output should clearly state **support** vs **continue** and cite evidence framing used in the implementation.”
 
 ---
 

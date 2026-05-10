@@ -34,7 +34,7 @@ This **Model Context Protocol (MCP) server** exposes **clinical decision-support
 - **Hour‑1 bundle & barriers** — `TrackSepsisBundle` summarizes bundle elements and surfaces documentation gaps or workflow barriers (for example therapy pending authorization when described in notes).
 - **Communication** — `GenerateShiftHandoff` drafts SBAR-style handoff text from structured inputs.
 - **De‑escalation** — When microbiology is present in `DocumentReference` text, `RecommendAntibioticDeEscalation` proposes narrowing against documented sensitivities and stewardship context.
-- **Stopping antibiotics** — `MonitorProcalcitoninAndStop` applies a published-style PCT trajectory interpretation for **support** (example series in repo sample: **18.4 → 10.2 → 4.8 → 1.2 → 0.3 ng/mL** through Day 4 in `MARCUS_WILLIAMS_DAY3_DOCUMENTREFERENCE.txt`).
+- **Stopping antibiotics** — `MonitorProcalcitoninAndStop` applies a published-style PCT trajectory interpretation for **support** (example series in **`demo-data/marcus_williams_day3_clinical_update.txt`**: **18.4 → 9.2 → 4.1 → 0.8 → 0.3 ng/mL** through Day 4).
 - **Discharge** — `GenerateSepsisDischargePackage` drafts PCP-facing text, patient education, and a structured care-plan style outline for follow-up.
 
 Exact wording of PA barriers, allergies, and organism panels depends on **what you upload** to `DocumentReference` for the patient; the repository includes one **Day 3** sample note to anchor microbiology and PCT.
@@ -110,7 +110,7 @@ Illustrative epidemiology often cited in sepsis programs (use as background, not
 **Demo patient:** Marcus Williams  
 **Example FHIR patient id (replace with your tenant’s id):** `61f96481-85f1-4e25-8fe8-cf8583e973f7`
 
-**Repository artifact:** `MARCUS_WILLIAMS_DAY3_DOCUMENTREFERENCE.txt` — paste or upload as a `DocumentReference` for prompts covering cultures and PCT. Add your own admission and discharge notes as additional documents for the full five-prompt arc.
+**Repository artifacts:** Upload all files under **`demo-data/`** as `DocumentReference` content for Marcus (admission through discharge prompts). Source of truth for PCT/microbiology is `marcus_williams_day3_clinical_update.txt`.
 
 **Prompts (run in order):**
 
